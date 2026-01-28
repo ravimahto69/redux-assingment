@@ -24,12 +24,18 @@ const Wallet = () => {
         <br />
         <div className="btns">
           <button className="one"
-            onClick={() => dispatch({ type: "DEPOSIT", payload: amount })}
+            onClick={() => {
+              dispatch({ type: "DEPOSIT", payload: amount });
+              setAmount(0);
+            }}
           >
             Deposit
           </button>
           <button className="two"
-            onClick={() => dispatch({ type: "WITHDRAW", payload: amount })}
+            onClick={() => {
+              dispatch({ type: "WITHDRAW", payload: amount });
+              setAmount(0);
+            }}
           >
             Withdraw
           </button>
